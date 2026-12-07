@@ -97,8 +97,8 @@
             }
         };
 
-        // Check for exact match or default
-        const titleObj = titles[path] || titles['/index.html'];
+        // Check for exact match; project pages keep the title in their HTML
+        const titleObj = titles[path];
         if (titleObj) {
             document.title = titleObj[lang];
         }

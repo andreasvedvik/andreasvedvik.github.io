@@ -607,31 +607,53 @@ section {
 /* ===========================================
    Project Detail Page
    =========================================== */
-.project-hero {
+.project-header {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 5% 40px;
+}
+
+.project-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--primary);
+}
+
+.project-gallery {
     max-width: 1000px;
     margin: 0 auto;
     padding: 0 5% 60px;
 }
 
-.project-hero img {
-    width: 100%;
-    max-height: 500px;
-    object-fit: cover;
-    margin-bottom: 2rem;
-}
-
-.project-content {
-    max-width: 800px;
+.project-gallery img {
+    display: block;
+    max-width: 100%;
+    max-height: 85vh;
     margin: 0 auto;
-    padding: 0 5% 100px;
 }
 
-.project-content h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(2rem, 5vw, 3rem);
-    font-weight: 400;
-    margin-bottom: 1.5rem;
+.project-nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 5% 80px;
+}
+
+.project-nav a {
+    padding: 0.75rem 0;
     color: var(--primary);
+}
+
+.project-meta h3 {
+    font-weight: 500;
+}
+
+.project-description .cast-list p {
+    margin-bottom: 0.25rem;
 }
 
 .project-meta {
